@@ -1,33 +1,38 @@
 import './App.css';
 
-function App() {
+export default function App() {
   return (
-<div class="main-container">
-        <div class="top-row">
-            <div class="top-left"></div>
-            <div class="top-center">
-                <div class="top-center-box"></div>
-                <div class="top-center-box"></div>
-            </div>
-            <div class="top-right"></div>
-        </div>
-        <div class="middle-row">
-            <div class="middle-left"></div>
-            <div class="middle-right">
-                <div class="middle-right-box-up"></div>
-                <div class="middle-right-box-down"></div>
-            </div>
-        </div>
-        <div class="bottom-row">
-            <div class="bottom-left"></div>
-            <div class="bottom-center">
-                <div class="bottom-center-box"></div>
-                <div class="bottom-center-box"></div>
-            </div>
-            <div class="bottom-right"></div>
-        </div>
-    </div>
-    );
-}
+    <div className="main-container">
+      <div className="top-row">
+        <div className="top-left"></div>
 
-export default App;
+        <div className="top-center">
+          <div className="top-center-box">Charlene</div>
+          <div className="top-center-box">Lugtu</div>
+        </div>
+
+        <div className="top-right"></div>
+      </div>
+
+      <div className="middle-row">
+        <div className="middle-left"> </div>
+
+        <div className="middle-right">
+          <div className="middle-right-box-up"> </div>
+          <div className="middle-right-box-down"> </div>
+        </div>
+      </div>
+
+      <div className="bottom-row">
+        <div className="bottom-left"></div>
+
+        <div className="bottom-center">
+          <div className="bottom-center-box">C-PCIT9</div>
+          <div className="bottom-center-box">IT3A</div>
+        </div>
+
+        <div className="bottom-right"></div>
+      </div>
+    </div>
+  );
+}
